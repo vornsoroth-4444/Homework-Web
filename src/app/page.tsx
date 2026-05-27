@@ -1,5 +1,5 @@
-import ButtonStateComponent from "./components/button-state-component";
-// import ButtonComponent from "./components/buttonComponent";
+// import ButtonStateComponent from "./components/buttonStateComponent";
+import ButtonStateComponent from "../components/button-state-component";
 
 export default function Home() {
   return (
