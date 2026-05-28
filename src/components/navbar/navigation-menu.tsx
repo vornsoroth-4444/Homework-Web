@@ -18,7 +18,7 @@ const menuObject: NavigationMenuType[] = [
   },
   {
     path: "/about/team",
-    menu: "About Team",
+    menu: "Team",
   },
   {
     path: "/contact",
